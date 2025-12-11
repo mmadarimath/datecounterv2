@@ -1,0 +1,83 @@
+/* GLOBAL PAGE LAYOUT */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  font-family: system-ui, sans-serif;
+}
+
+/* CARD CONTAINER WITH SHADOW + HOVER */
+.app-card {
+  padding: 30px;
+  width: 350px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.15);
+}
+
+/* SLIDER SECTION */
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.step-value {
+  width: 32px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* COUNTER ROW */
+.counter-row {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.count-input {
+  width: 90px;
+  padding: 6px;
+  text-align: center;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* BUTTONS */
+button {
+  padding: 7px 14px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  background: white;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background: #eaeaea;
+  transform: translateY(-1px);
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: #f0f0f0;
+}
+
+/* DATE TEXT */
+.date-text {
+  margin-top: 18px;
+  text-align: center;
+  color: #444;
+}
